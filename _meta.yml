@@ -1,0 +1,9 @@
+name: Jazz Club
+description: Moody and warm — an espresso-dark, grainy record-sleeve palette lit by amber, with confident condensed Oswald caps. For jazz clubs and intimate music rooms.
+accent_color: "#d8863a"
+preview_image: null
+
+content:
+  - { key: hero_image, label: "Hero / background image", type: image,    scope: setting }
+  - { key: tagline,    label: "Strapline",                type: text,     scope: setting, required: true }
+  - { key: home_intro, label: "Welcome blurb",            type: richtext, scope: snippet,  required: false }
